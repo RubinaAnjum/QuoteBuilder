@@ -39,3 +39,13 @@ yarn-error.log*
 # typescript
 *.tsbuildinfo
 next-env.d.ts
+
+# project-local npm cache (workaround for root-owned global cache)
+.npm-cache/
+.npmrc
+
+# playwright
+/test-results/
+/playwright-report/
+/playwright/.cache/
+
